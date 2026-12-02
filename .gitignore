@@ -1,0 +1,9 @@
+*.env
+!*.env.contoh
+kuota.json
+*.jpg
+*.jpeg
+*.png
+*.bacaan.json
+__pycache__/
+.DS_Store
